@@ -14,6 +14,11 @@ Proyecto de título en equipo. Tienda en línea con pagos, panel de administraci
 
 `JavaScript` `Node.js` `Firebase` `Cloud Run` `Mercado Pago`
 
+### [Faro Beneficios: panel administrativo](https://benjaminstavrakopulos.github.io/panel-tarjeta-beneficios/login.html)
+Prototipo para gestionar una tarjeta digital de beneficios: socios, comercios, comunicaciones y mapa de uso. Usa datos ficticios. [Código](https://github.com/BenjaminStavrakopulos/panel-tarjeta-beneficios)
+
+`HTML` `CSS` `JavaScript` `Leaflet`
+
 ### [Zelda Companion App](https://github.com/BenjaminStavrakopulos/appZelda.nuevo)
 Aplicación móvil con cuentas de usuario, armas y monstruos de Breath of the Wild, y registros propios con foto. [Página de presentación](https://benjaminstavrakopulos.github.io/zelda.github.io/)
 
