@@ -20,7 +20,7 @@ Prototipo para gestionar una tarjeta digital de beneficios: socios, comercios, c
 `HTML` `CSS` `JavaScript` `Leaflet`
 
 ### [Zelda Companion App](https://github.com/BenjaminStavrakopulos/appZelda.nuevo)
-Aplicación móvil con cuentas de usuario, armas y monstruos de Breath of the Wild, y registros propios con foto. [Página de presentación](https://benjaminstavrakopulos.github.io/zelda.github.io/)
+Aplicación móvil con cuentas de usuario, armas y monstruos de Breath of the Wild, y registros propios. [Página de presentación](https://benjaminstavrakopulos.github.io/zelda.github.io/)
 
 `Ionic` `Angular` `TypeScript` `Firebase` `Capacitor`
 
